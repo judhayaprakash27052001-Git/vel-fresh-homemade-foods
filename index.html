@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEL Fresh Homemade Idly Dosa Batter & Masala Powder</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2e7d32;
+            --primary-light: #4caf50;
+            --primary-dark: #1b5e20;
+            --secondary: #ff9800;
+            --secondary-light: #ffb74d;
+            --accent: #d32f2f;
+            --light: #f9f9f9;
+            --dark: #333;
+            --gray: #777;
+            --light-gray: #f5f5f5;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+            --border-radius: 12px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+            background-color: #fff;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: 5px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            transition: var(--transition);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            box-shadow: 0 5px 15px rgba(46, 125, 50, 0.3);
+            transition: var(--transition);
+        }
+
+        .logo:hover .logo-icon {
+            transform: rotate(15deg) scale(1.1);
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 24px;
+            color: var(--primary-dark);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            color: var(--secondary);
+            font-size: 18px;
+            display: block;
+            font-weight: 500;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 26px;
+            color: var(--primary);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            color: var(--secondary);
+        }
+
+        .order-btn {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(255, 152, 0, 0.3);
+            letter-spacing: 0.5px;
+        }
+
+        .order-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 152, 0, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 200px 0 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(46, 125, 50, 0.1), rgba(255, 152, 0, 0.1));
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 25px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease 0.3s forwards;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero h1 .highlight {
+            color: var(--secondary-light);
+            display: block;
+            font-size: 2.8rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease 0.5s forwards;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease 0.7s forwards;
+        }
+
+        .btn {
+            padding: 14px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-block;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .btn:hover::before {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            box-shadow: 0 5px 15px rgba(46, 125, 50, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(46, 125, 50, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background-color: white;
+            color: var(--dark);
+            transform: translateY(-5px);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            color: var(--primary-dark);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 20px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .about-text h3::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            height: 80%;
+            width: 5px;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+            border-radius: 3px;
+        }
+
+        .about-text p {
+            margin-bottom: 25px;
+            color: var(--gray);
+            font-size: 1.05rem;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            width: calc(50% - 12.5px);
+            padding: 15px;
+            background-color: var(--light-gray);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .feature:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            background-color: white;
+        }
+
+        .feature i {
+            color: var(--primary);
+            font-size: 1.4rem;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .about-image {
+            flex: 1;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-hover);
+            animation: float 4s ease-in-out infinite;
+            transform-origin: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Products Section */
+        .products {
+            background-color: var(--light-gray);
+        }
+
+        .product-categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .category-btn {
+            padding: 12px 28px;
+            background-color: white;
+            border: 2px solid var(--primary-light);
+            color: var(--primary);
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .category-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .category-btn:hover::before, .category-btn.active::before {
+            width: 100%;
+        }
+
+        .category-btn:hover, .category-btn.active {
+            color: white;
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(46, 125, 50, 0.2);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 35px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            opacity: 0;
+            transform: translateY(30px);
+            position: relative;
+        }
+
+        .product-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .product-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 50px;
+        }
+
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.4));
+        }
+
+        .product-image i {
+            position: relative;
+            z-index: 1;
+            font-size: 60px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .product-info {
+            padding: 25px;
+        }
+
+        .product-info h3 {
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+
+        .product-info p {
+            color: var(--gray);
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: flex;
+            gap: 60px;
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-info h3 {
+            color: var(--primary);
+            margin-bottom: 25px;
+            font-size: 1.9rem;
+        }
+
+        .contact-details {
+            margin-top: 35px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+            padding: 20px;
+            background-color: var(--light-gray);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+            background-color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-item i {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .contact-form {
+            flex: 1;
+            background-color: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .contact-form:hover {
+            box-shadow: var(--shadow-hover);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--primary-dark);
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1);
+        }
+
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--primary-dark), #144218);
+            color: white;
+            padding: 80px 0 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(8px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+            font-size: 1.1rem;
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .copyright {
+            font-size: 0.95rem;
+            color: #aaa;
+        }
+
+        .credits {
+            display: flex;
+            gap: 30px;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        .credits a {
+            color: var(--secondary-light);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .credits a:hover {
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .deepseek-badge {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            z-index: -1;
+            opacity: 0.1;
+        }
+
+        .floating-1 {
+            top: 10%;
+            left: 5%;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-2 {
+            bottom: 10%;
+            right: 5%;
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, var(--secondary), var(--accent));
+            border-radius: 50% 20% 50% 30% / 60% 40% 60% 40%;
+            animation: float 8s ease-in-out infinite reverse;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.4rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .about-content, .contact-container {
+                flex-direction: column;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+            
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 2.1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                padding: 25px;
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+                border-radius: 0 0 15px 15px;
+            }
+            
+            .nav-links.active {
+                display: flex;
+                animation: fadeInUp 0.5s ease;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 160px 0 80px;
+                background-attachment: scroll;
+                margin-top: 60px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .feature {
+                width: 100%;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .credits {
+                flex-direction: column;
+                gap: 15px;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 1.6rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .contact-form {
+                padding: 25px;
+            }
+            
+            .floating-element {
+                display: none;
+            }
+            
+            .logo-text {
+                font-size: 20px;
+            }
+            
+            .logo-text span {
+                font-size: 16px;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, var(--primary), var(--primary-light));
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(to bottom, var(--primary-dark), var(--primary));
+        }
+
+        /* Modal Styles */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            animation: fadeIn 0.3s ease forwards;
+        }
+        
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        
+        .modal-content {
+            background-color: white;
+            border-radius: var(--border-radius);
+            width: 90%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            transform: translateY(30px);
+            animation: slideUp 0.4s ease forwards;
+        }
+        
+        @keyframes slideUp {
+            to { transform: translateY(0); }
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--dark);
+            cursor: pointer;
+            z-index: 10;
+            transition: var(--transition);
+        }
+        
+        .modal-close:hover {
+            color: var(--accent);
+            transform: rotate(90deg);
+        }
+        
+        .modal-body {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .modal-image {
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+            border-radius: var(--border-radius) var(--border-radius) 0 0;
+        }
+        
+        .modal-info {
+            padding: 30px;
+        }
+        
+        .modal-info h3 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+        
+        .modal-info p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .modal-actions {
+            display: flex;
+            gap: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .modal-body {
+                flex-direction: column;
+            }
+            
+            .modal-image {
+                height: 200px;
+            }
+            
+            .modal-actions {
+                flex-direction: column;
+            }
+        }
+
+        /* Notification Styles */
+        .notification {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            padding: 15px 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-hover);
+            z-index: 3000;
+            transform: translateX(150%);
+            animation: slideInRight 0.5s ease forwards, slideOutRight 0.5s ease 2.5s forwards;
+        }
+        
+        @keyframes slideInRight {
+            to { transform: translateX(0); }
+        }
+        
+        @keyframes slideOutRight {
+            to { transform: translateX(150%); }
+        }
+        
+        .notification-content {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .notification-content i {
+            font-size: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-mortar-pestle"></i>
+                    </div>
+                    <div class="logo-text">VEL Fresh<br><span>Homemade Foods</span></div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button class="order-btn">Order Now</button></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-element floating-1"></div>
+        <div class="floating-element floating-2"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>VEL Fresh Homemade<br><span class="highlight">Idly Dosa Batter & Masala Powder</span></h1>
+                <p>VEL Fresh Homemade Foods provides freshly prepared idly dosa batter, traditional podis and masala powders made with high quality ingredients. Our products are hygienically prepared using traditional methods without preservatives.</p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn btn-primary">Explore Products</a>
+                    <a href="#contact" class="btn btn-secondary">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About VEL Fresh</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Traditional Taste with Modern Convenience</h3>
+                    <p>VEL Fresh Homemade Foods brings you the authentic taste of South India with our range of freshly prepared idly dosa batter, traditional podis, and masala powders. Our products are made using traditional methods without any preservatives, ensuring you get the same taste and nutrition as homemade food.</p>
+                    <p>We use only high-quality ingredients and maintain strict hygiene standards in our preparation process. Our batter is prepared fresh daily, and our spice powders are carefully ground to preserve their aroma and flavor.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <h4>Fresh Daily Batter</h4>
+                                <p>Prepared fresh every day for optimal taste</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-ban"></i>
+                            <div>
+                                <h4>No Preservatives</h4>
+                                <p>100% natural with no artificial additives</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-hand-sparkles"></i>
+                            <div>
+                                <h4>Hygienically Prepared</h4>
+                                <p>Prepared in clean, sanitized kitchens</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <h4>Doorstep Delivery</h4>
+                                <p>Fresh products delivered to your home</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="South Indian Food">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Products</h2>
+            </div>
+            
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="batter">Fresh Batter</button>
+                <button class="category-btn" data-category="podis">Podis</button>
+                <button class="category-btn" data-category="masala">Masala Powders</button>
+                <button class="category-btn" data-category="ready">Ready Mix</button>
+                <button class="category-btn" data-category="other">Other Items</button>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- Product cards will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Place your order online and get fresh homemade batter and masala powders delivered to your doorstep. We guarantee quality, taste, and freshness in every product.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>South Indian Kitchen, Food Street, Chennai, Tamil Nadu</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+91 9962225337</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>order@velfreshfoods@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Place Your Order</h3>
+                    <form id="orderForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" required placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="Enter your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="product">Select Product</label>
+                            <select id="product" required>
+                                <option value="">Choose a product</option>
+                                <option value="idly-batter">Idly Batter</option>
+                                <option value="dosa-batter">Dosa Batter</option>
+                                <option value="idly-podi">Idly Podi (Gun Powder)</option>
+                                <option value="sambar-powder">Sambar Powder</option>
+                                <option value="garam-masala">Garam Masala</option>
+                                <option value="homemade-ghee">Homemade Ghee</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="quantity">Quantity</label>
+                            <input type="number" id="quantity" min="1" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Notes</label>
+                            <textarea id="message" placeholder="Any special instructions or additional items?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Place Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>VEL Fresh</h3>
+                    <p>Providing freshly prepared idly dosa batter, traditional podis and masala powders made with high quality ingredients. Quality, taste, and freshness guaranteed.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Our Products</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products" data-category="batter">Fresh Batter</a></li>
+                        <li><a href="#products" data-category="podis">Podis (Dry Powders)</a></li>
+                        <li><a href="#products" data-category="masala">Masala Powders</a></li>
+                        <li><a href="#products" data-category="ready">Ready Mix Masalas</a></li>
+                        <li><a href="#products" data-category="other">Other Items</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Business Hours</h3>
+                    <ul class="footer-links">
+                        <li>Monday - Friday: 8 AM - 8 PM</li>
+                        <li>Saturday: 8 AM - 10 PM</li>
+                        <li>Sunday: 9 AM - 6 PM</li>
+                        <li>Online Orders: 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 VEL Fresh Homemade Idly Dosa Batter & Masala Powder. All rights reserved.</p>
+                </div>
+                <div class="credits">
+                    <a href="https://judhayaprakash27052001-git.github.io/Personal-Portfolio-Blog/" target="_blank">
+                        <i class="fas fa-code"></i> Built by Udhaya
+                    </a>
+                    <a href="https://www.deepseek.com" target="_blank" class="deepseek-badge">
+                        <i class="fas fa-robot"></i> Powered by DeepSeek AI
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Product Data with Images (No Prices)
+        const products = [
+            // Fresh Batter Items
+            { name: "Idly Batter", category: "batter", desc: "Perfectly fermented batter for soft and fluffy idlis", image: "https://i.pinimg.com/736x/b1/ee/d0/b1eed006518e4fc6cf02f9e4be38c961.jpg" },
+            { name: "Dosa Batter", category: "batter", desc: "Traditional batter for crispy golden dosas", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcJq0sxL--zYjWo12w5hrXKtN-qTBQk2epGg&s" },
+            { name: "Idly Dosa Combo Batter", category: "batter", desc: "Combination batter for both idlis and dosas", image: "https://i.pinimg.com/736x/b1/ee/d0/b1eed006518e4fc6cf02f9e4be38c961.jpg" },
+            { name: "Rava Dosa Batter", category: "batter", desc: "Special batter for delicious rava dosas", image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2020/02/rava-dosa-recipe-008.webp" },
+            { name: "Adai Batter", category: "batter", desc: "Protein-rich batter for nutritious adai", image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2017/09/adai-dosa-recipe-08.webp" },
+            { name: "Paniyaram Batter", category: "batter", desc: "Perfect batter for soft and tasty paniyaram", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRllZv-qWnj8IQ7DJILikVo0oF9rdr0DACPNw&s" },
+            { name: "Appam Batter", category: "batter", desc: "Traditional batter for fluffy appams", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7HNH-lgwDQ5w631sxJCp505EV7JDL2zSCg&s" },
+            { name: "Multi Grain Batter", category: "batter", desc: "Healthy batter with multiple grains", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-IWPIVb44U0MiczL8IX_3p7cRzZNbnC1XaA&s" },
+            
+            // Podis (Dry Powders)
+            { name: "Idly Podi (Gun Powder)", category: "podis", desc: "Spicy and flavorful podi for idlis and dosas", image: "https://i.ytimg.com/vi/ed_Y-EqMYJI/hqdefault.jpg" },
+            { name: "Curry Leaves Podi", category: "podis", desc: "Aromatic podi with fresh curry leaves", image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2023/07/curry-leaves-powder-karivepaku-podi.jpg" },
+            { name: "Paruppu Podi (Dal Powder)", category: "podis", desc: "Traditional lentil-based podi", image: "https://5.imimg.com/data5/ANDROID/Default/2022/5/ZO/IZ/AU/112911511/product-jpeg-500x500.jpg" },
+            { name: "Garlic Podi", category: "podis", desc: "Flavorful podi with garlic essence", image: "https://rakskitchen.net/wp-content/uploads/2019/08/dhaniya-poondu-podi-500x500.jpg" },
+            { name: "Ellu Podi (Sesame Powder)", category: "podis", desc: "Nutritious podi with sesame seeds", image: "https://www.kannammacooks.com/wp-content/uploads/ellu-podi-recipe.jpg" },
+            { name: "Murungai Ilai Podi (Drumstick Leaves)", category: "podis", desc: "Healthy podi with drumstick leaves", image: "https://srivarahafoods.com/cdn/shop/files/Moringa_leaves_powder_2_600x.png?v=1766466562" },
+            { name: "Karuveppilai Podi", category: "podis", desc: "Traditional curry leaves powder", image: "https://srivarahafoods.com/cdn/shop/files/SriVarahaFoods-Curry-Leaves-Karuveppilai-Powder-Podi.webp?v=1750331977" },
+            { name: "Kollu Podi (Horse Gram)", category: "podis", desc: "Protein-rich horse gram powder", image: "https://www.sharmispassions.com/wp-content/uploads/2014/11/kollu-podi2-500x500.jpg" },
+            { name: "Vallarai Podi", category: "podis", desc: "Memory-enhancing gotu kola powder", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR8CxJ8RMp7W2DywWr9Trygt739cj6BcGn3g&s" },
+            { name: "Coriander Podi", category: "podis", desc: "Fragrant podi with coriander seeds", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRecFhAmKD7yjVb1nOdP2LQoArmAvYzKZX1Tg&s" },
+            
+            // Masala Powders
+            { name: "Sambar Powder", category: "masala", desc: "Authentic sambar powder for flavorful sambar", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReZaVcc_V7Q5DIqRFMcUOcY6eKQcev_pBCjQ&s" },
+            { name: "Rasam Powder", category: "masala", desc: "Traditional rasam powder for tangy rasam", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8h0s-6RbocanQ3kJc4zI0AB3D94VmXhE6Yg&s" },
+            { name: "Chicken Masala", category: "masala", desc: "Special blend for delicious chicken curries", image: "https://d1n5l80rwxz6pi.cloudfront.net/chicken-masala-powder-uses-and-benefits.jpg" },
+            { name: "Mutton Masala", category: "masala", desc: "Rich masala for flavorful mutton dishes", image: "https://tiimg.tistatic.com/fp/1/009/653/mutton-masala-powder-814.jpg" },
+            { name: "Fish Fry Masala", category: "masala", desc: "Spicy masala for crispy fish fry", image: "https://d3kgrlupo77sg7.cloudfront.net/media/chococoorgspice.com/images/products/fish-fry-masala-100gm-mangalorean-delight-fish-masala-mix.20240222005057.webp" },
+            { name: "Garam Masala", category: "masala", desc: "Aromatic blend of warming spices", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlRBiKrXa-sEr8MDlJmw90_dJ8pkDNIfGP1g&s" },
+            { name: "Biryani Masala", category: "masala", desc: "Special masala for fragrant biryanis", image: "https://www.awesomecuisine.com/wp-content/uploads/2019/03/Biryani-Masala-Powder.jpg" },
+            { name: "Kitchen King Masala", category: "masala", desc: "Versatile masala for multiple dishes", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOgi_Hl1poXlYICA5m6KQVcJJb99qIo2mDLA&s" },
+            { name: "Curry Masala", category: "masala", desc: "All-purpose masala for curries", image: "https://5.imimg.com/data5/SELLER/Default/2024/8/439844837/JA/GF/DJ/122668413/curry-masala-powder.jpg" },
+            { name: "Chaat Masala", category: "masala", desc: "Tangy masala for chaats and snacks", image: "https://www.seriouseats.com/thmb/G4zfpHIB-D138B6_yAaRNA7SWUc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__recipes__images__2017__10__20170921-chaat-vicky-wasik-12-4a90017cf725423197bd1b318cec4484.jpg" },
+            
+            // Ready Mix Masalas
+            { name: "Puliyogare Mix", category: "ready", desc: "Ready mix for tangy tamarind rice", image: "https://d3kgrlupo77sg7.cloudfront.net/media/chococoorgspice.com/images/products/homemade-puliyogare-mix-250-gm-coorg-puliyogare-powder-tamarind-rice-masala.20220927163539.webp" },
+            { name: "Lemon Rice Mix", category: "ready", desc: "Instant mix for refreshing lemon rice", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs6Jf1voRlKEmqeCwhf4Fqs4-8YmaU2YkQYQ&s" },
+            { name: "Tomato Rice Mix", category: "ready", desc: "Flavorful mix for tomato rice", image: "https://2.wlimg.com/product_images/bc-full/2023/9/2981167/tomato-rice-mix-powder-1686303547-6930497.jpeg" },
+            { name: "Coconut Rice Mix", category: "ready", desc: "Aromatic mix for coconut rice", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwnqD1sEGSxyqimulZLJr1anlGGhTSbO-Mlw&s" },
+            { name: "Curry Leaves Rice Mix", category: "ready", desc: "Fragrant mix for curry leaves rice", image: "https://5.imimg.com/data5/SELLER/Default/2024/7/432580747/LA/ON/GN/192912683/curry-leaf-rice-mix.jpeg" },
+            { name: "Vatha Kuzhambu Powder", category: "ready", desc: "Traditional powder for vatha kuzhambu", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy0C4iMbGgxhohqik68Wi_pCc7ENx7tPCYOQ&s" },
+            { name: "Bisibelebath Powder", category: "ready", desc: "Authentic powder for bisibelebath", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPXxdCibcxJ2oJnQSaNHBSit4CKTJgWitj9g&s" },
+            
+            // Other Items
+            { name: "Homemade Ghee", category: "other", desc: "Pure homemade ghee for authentic flavor", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsDjQjdwh2Wm1u2TwpgdFR9L72IVmHiQP6jA&s" },
+            { name: "Pickles (Mango, Lemon, Garlic)", category: "other", desc: "Traditional homemade pickles", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtKSw34vrq1q3-jUZEA6ze_rG_At0AAfDfpA&s" },
+            { name: "Fryums", category: "other", desc: "Crispy fryums for accompaniments", image: "https://m.media-amazon.com/images/I/91gv1s-ANlS.jpg" },
+            { name: "Papad", category: "other", desc: "Thin and crispy papads", image: "https://chandravilas.com/wp-content/uploads/2022/09/1.jpg" },
+            { name: "Ready to Cook Mixes", category: "other", desc: "Convenient ready-to-cook meal mixes", image: "https://foodmanifest.com/wp-content/uploads/2025/07/Soft-Pink-Aesthetic-Skincare-Product-Instagram-Story-1-1024x576.webp" }
+        ];
+        
+        // Render Products
+        const productGrid = document.getElementById('productGrid');
+        
+        function renderProducts(category = 'all') {
+            productGrid.innerHTML = '';
+            
+            const filteredProducts = category === 'all' 
+                ? products 
+                : products.filter(product => product.category === category);
+            
+            filteredProducts.forEach((product, index) => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.setAttribute('data-category', product.category);
+                productCard.innerHTML = `
+                    <div class="product-image" style="background-image: url('${product.image}')">
+                        <i class="fas fa-${getIconForCategory(product.category)}"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>${product.name}</h3>
+                        <p>${product.desc}</p>
+                    </div>
+                `;
+                
+                productGrid.appendChild(productCard);
+                
+                // Product card click
+                productCard.addEventListener('click', function() {
+                    showProductModal(product);
+                });
+                
+                // Add animation with delay
+                setTimeout(() => {
+                    productCard.classList.add('visible');
+                }, index * 100);
+            });
+        }
+        
+        // Get icon for category
+        function getIconForCategory(category) {
+            switch(category) {
+                case 'batter': return 'blender';
+                case 'podis': return 'pepper-hot';
+                case 'masala': return 'mortar-pestle';
+                case 'ready': return 'box';
+                case 'other': return 'shopping-basket';
+                default: return 'shopping-bag';
+            }
+        }
+        
+        // Show product modal
+        function showProductModal(product) {
+            // Create modal HTML
+            const modalHTML = `
+                <div class="modal-overlay" id="productModal">
+                    <div class="modal-content">
+                        <button class="modal-close"><i class="fas fa-times"></i></button>
+                        <div class="modal-body">
+                            <div class="modal-image" style="background-image: url('${product.image}')"></div>
+                            <div class="modal-info">
+                                <h3>${product.name}</h3>
+                                <p>${product.desc}</p>
+                                <div class="modal-actions">
+                                    <button class="btn btn-primary order-now-modal">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            // Add modal to body
+            document.body.insertAdjacentHTML('beforeend', modalHTML);
+            
+            // Get modal elements
+            const modal = document.getElementById('productModal');
+            const closeBtn = modal.querySelector('.modal-close');
+            const orderNowBtn = modal.querySelector('.order-now-modal');
+            
+            // Close modal
+            closeBtn.addEventListener('click', () => {
+                modal.style.animation = 'fadeOut 0.3s ease forwards';
+                modal.querySelector('.modal-content').style.animation = 'slideDown 0.3s ease forwards';
+                
+                setTimeout(() => {
+                    modal.remove();
+                }, 300);
+            });
+            
+            // Close modal when clicking outside
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    closeBtn.click();
+                }
+            });
+            
+            // Order now from modal
+            orderNowBtn.addEventListener('click', () => {
+                closeBtn.click();
+                setTimeout(() => {
+                    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                    // Pre-fill product in order form
+                    document.getElementById('product').value = product.name.toLowerCase().replace(/\s+/g, '-');
+                }, 400);
+            });
+        }
+        
+        // Show notification
+        function showNotification(message) {
+            // Remove existing notification
+            const existingNotification = document.querySelector('.notification');
+            if (existingNotification) existingNotification.remove();
+            
+            // Create notification
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.innerHTML = `
+                <div class="notification-content">
+                    <i class="fas fa-check-circle"></i>
+                    <span>${message}</span>
+                </div>
+            `;
+            
+            // Add notification to body
+            document.body.appendChild(notification);
+            
+            // Remove notification after 3 seconds
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    notification.remove();
+                }
+            }, 3000);
+        }
+        
+        // Initialize products
+        renderProducts();
+        
+        // Category filter
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter products
+                const category = this.getAttribute('data-category');
+                renderProducts(category);
+                
+                // Scroll to products section if not already visible
+                const productsSection = document.getElementById('products');
+                const rect = productsSection.getBoundingClientRect();
+                if (rect.top < 0 || rect.bottom > window.innerHeight) {
+                    productsSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // Footer category links
+        document.querySelectorAll('.footer-links a[data-category]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const category = this.getAttribute('data-category');
+                
+                // Update active button
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                document.querySelector(`.category-btn[data-category="${category}"]`).classList.add('active');
+                
+                // Filter products
+                renderProducts(category);
+                
+                // Scroll to products section
+                document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+        
+        // Order form submission
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const product = document.getElementById('product').options[document.getElementById('product').selectedIndex].text;
+            const quantity = document.getElementById('quantity').value;
+            const phone = document.getElementById('phone').value;
+            
+            // Form validation
+            if (!name || !phone || !product) {
+                showNotification('Please fill all required fields!');
+                return;
+            }
+            
+            // Simulate form submission
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                showNotification(`Thank you ${name}! Your order for ${quantity} ${product}(s) has been received. We will contact you at ${phone} shortly.`);
+                
+                // Reset form
+                this.reset();
+                document.getElementById('quantity').value = 1;
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Scroll to top
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 1500);
+        });
+        
+        // Order Now buttons
+        document.querySelectorAll('.order-btn, .btn-primary[href="#contact"]').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                if(this.getAttribute('href') === '#contact') {
+                    e.preventDefault();
+                    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // Scroll animations for sections
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for scroll animation
+        document.querySelectorAll('.product-card').forEach(card => {
+            observer.observe(card);
+        });
+        
+        // Add floating particles to hero section
+        function createFloatingParticles() {
+            const hero = document.querySelector('.hero');
+            for (let i = 0; i < 15; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'floating-particle';
+                particle.style.cssText = `
+                    position: absolute;
+                    width: ${Math.random() * 10 + 5}px;
+                    height: ${Math.random() * 10 + 5}px;
+                    background: rgba(255, 255, 255, ${Math.random() * 0.3 + 0.1});
+                    border-radius: 50%;
+                    top: ${Math.random() * 100}%;
+                    left: ${Math.random() * 100}%;
+                    animation: floatParticle ${Math.random() * 10 + 10}s linear infinite;
+                    z-index: 0;
+                `;
+                hero.appendChild(particle);
+            }
+            
+            // Add particle animation
+            const particleAnimation = document.createElement('style');
+            particleAnimation.innerHTML = `
+                @keyframes floatParticle {
+                    0% {
+                        transform: translateY(0) rotate(0deg);
+                        opacity: 0;
+                    }
+                    10% {
+                        opacity: 1;
+                    }
+                    90% {
+                        opacity: 1;
+                    }
+                    100% {
+                        transform: translateY(-100vh) rotate(360deg);
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(particleAnimation);
+        }
+        
+        // Initialize floating particles
+        createFloatingParticles();
+    </script>
+</body>
+</html>
